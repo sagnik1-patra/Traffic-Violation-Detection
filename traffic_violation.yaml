@@ -1,0 +1,5 @@
+names:
+- violation
+nc: 1
+train: C:\Users\sagni\Downloads\Traffic Violation\images
+val: C:\Users\sagni\Downloads\Traffic Violation\images
